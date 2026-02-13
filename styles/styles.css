@@ -1,0 +1,143 @@
+body {
+    font-family: "Playfair Display", serif;
+    background-color: lightblue;
+    margin: 0;
+    padding: 0;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+    margin: auto;
+}
+
+h1 {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    font-family: Lato, sans-serif;
+    color: steelblue;
+}
+
+.gridOne {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 80%;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.gridOne-text-two {
+    color: blue;
+}
+
+.gridTwo {
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    width: 80%;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    color: black;
+    font-weight: 600;
+
+}
+
+.gridTwo-column-one {
+    background-color: red;
+}
+.gridTwo-column-two {
+    background-color: blue;
+}
+.gridTwo-column-three {
+    background-color: yellow;
+}
+
+.gridThree {
+    display: grid;
+    grid-template-rows: 1fr 3fr;
+    /*width: 500px;
+    height: 300px;*/
+    margin-top: 50px;
+    margin-bottom: 50px;
+    background-color: #f0f0f0;
+}
+
+.gridThree-row-two {
+    width: 500px;
+    height: 225px;
+}
+
+.gridThree-row-two img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gridFour {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+    width: 500px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    background-color: green;
+}
+
+#gridFour-row-two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    height: 100%;
+}
+
+.gridFive-wrapper {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    width: 500px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    background-color: rgb(74, 164, 74);
+}
+
+.gridFive {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    height: 100%;
+    justify-items: center;
+    align-items: center;
+}
+
+.gridFive img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    padding: 15px;
+}
+
+.gridSix {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    width: 500px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    background-color: lightgray;
+ }
+
+ .gridSix i { 
+    font-size: 50px;
+    margin-left: 50px;
+ }
+ 
+ .gridSix p {
+    font-size: 20px;
+    font-family: "Comic Relief", system-ui;
+    font-weight: 600;
+    font-size: 24px;
+    align-content: center;
+    
+}
